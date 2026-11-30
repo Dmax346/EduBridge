@@ -1,21 +1,19 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Security fixes are intended for the latest version on the default branch. Older versions may not receive updates.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Please do not report security issues in a public issue or discussion.
 
-Use this section to tell people how to report a vulnerability.
+If private vulnerability reporting is enabled for this GitHub repository, use it to contact the maintainer. Otherwise, contact the maintainer privately through the contact information on their GitHub profile.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Include a description of the issue, steps to reproduce it, its possible impact, and the affected version or files. Please avoid sharing personal or sensitive information in your report.
+
+The maintainer will review reports as soon as possible. Please give them a chance to investigate and make a fix before sharing the issue publicly.
+
+## Security notes
+
+In the current app code, favorites are stored in the browser using local storage. Resource links lead to third-party websites, which have their own security and privacy practices. Don’t enter confidential or personal information into the app.
